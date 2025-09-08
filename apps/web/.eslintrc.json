@@ -12,6 +12,7 @@
     "indent": ["error", 2], 
     "quotes": ["error", "single"],
     "no-unused-vars": "off",
-    "no-console": ["warn", { "allow": ["warn", "error"] }]
+    "no-console": ["warn", { "allow": ["warn", "error"] }],
+    "react/react-in-jsx-scope": "off"
   }
 }

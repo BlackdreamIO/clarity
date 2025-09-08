@@ -5,7 +5,7 @@
   "tsx": true,
   "tailwind": {
     "config": "",
-    "css": "app/globals.css",
+    "css": "app/styles/globals.css",
     "baseColor": "neutral",
     "cssVariables": true,
     "prefix": ""
@@ -14,7 +14,7 @@
   "aliases": {
     "components": "@/components/shadecn",
     "utils": "@/lib/utils",
-    "ui": "@/components/shadecn/ui",
+    "ui": "@/components/shadecn",
     "lib": "@/lib",
     "hooks": "@/hooks"
   },

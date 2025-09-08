@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import "./globals.css";
 import { RootConfig } from "@/config/RootConfig";
+import "@/styles/globals.css";
 
 export const metadata: Metadata = RootConfig.metadata;
 
